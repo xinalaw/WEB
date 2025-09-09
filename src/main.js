@@ -17,6 +17,15 @@ const tasksBoardPresenter = new TasksBoardPresenter({
 });
 
 render(new HeaderComponent(), bodyContainer, RenderPosition.BEFOREBEGIN);
-render(new FormAddTaskComponent(), formContainer);
+
+const formAddTaskComponent = new FormAddTaskComponent({
+    onClick: handleNewTaskButtonClick
+});
+
+function handleNewTaskButtonClick() {
+    tasksBoardPresenter.createTask();
+}
+
+render(formAddTaskComponent, formContainer);
 
 tasksBoardPresenter.init();

@@ -23,5 +23,20 @@ export const tasks = [
 		id: "8",
 		title: "Настроить маршрутизацию в React",
 		status: "done",
+	},
+	{
+		id: "9",
+		title: "Элемент в мусорке",
+		status: "basket",
+	},
+	{
+		id: "10",
+		title: "Мусор",
+		status: "basket",
+	},
+	{
+		id: "11",
+		title: "Пять",
+		status: "basket",
 	}
 ];
